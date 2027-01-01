@@ -12,12 +12,39 @@
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/forms.js" defer></script>
   
+<style>
+/* EAZY SFA: native carousel copy and separate right-side artwork. */
+.banner-slide.eazy-sfa-slide { background: linear-gradient(105deg,#041b36,#073969); }
+.banner-slide.eazy-sfa-slide::after { display:none; }
+.eazy-sfa-visual { position:absolute; right:0; top:0; bottom:0; width:49%; overflow:hidden; background:#073969; }
+.eazy-sfa-visual img { position:absolute; right:0; top:0; height:100%; width:auto; max-width:none; display:block; clip-path:inset(0 0 0 54%); }
+.eazy-sfa-visual::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,#073969 0%,transparent 19%); pointer-events:none; }
+.eazy-sfa-slide .banner-content { padding-bottom:30px; }
+.eazy-sfa-slide .banner-copy { width:48%; max-width:650px; }
+.eazy-sfa-slide .banner-copy h2 { font-size:clamp(2rem,3.6vw,3.8rem); }
+.eazy-sfa-slide .sfa-features { font-size:clamp(.85rem,1.15vw,1.05rem); line-height:1.65; color:#d6efff; margin-top:12px; }
+.eazy-sfa-slide .banner-btn { margin-top:18px; }
+@media(max-width:900px) and (min-width:621px) { .eazy-sfa-slide .banner-copy { width:52%; } .eazy-sfa-visual { width:46%; } }
+@media(max-width:620px) {
+ .eazy-sfa-visual { top:0; bottom:auto; height:210px; width:100%; }
+ .eazy-sfa-visual img { right:0; height:100%; }
+ .eazy-sfa-visual::after { background:linear-gradient(0deg,#05274a,transparent 25%); }
+ .eazy-sfa-slide .banner-content { align-items:flex-start; padding-top:218px; padding-bottom:36px; }
+ .eazy-sfa-slide .banner-copy { width:100%; max-width:none; padding-inline:22px; }
+ .eazy-sfa-slide .banner-kicker { margin-bottom:6px; }
+ .eazy-sfa-slide .banner-copy h2 { font-size:1.75rem; margin-bottom:8px; }
+ .eazy-sfa-slide .banner-copy p { font-size:.9rem; line-height:1.4; }
+ .eazy-sfa-slide .sfa-features { margin-top:8px; font-size:.8rem; }
+ .eazy-sfa-slide .banner-btn { margin-top:12px; }
+}
+</style>
 </head>
 <body>
   <div data-site-header></div>
   <main>
 <section class="banner-slider" aria-label="MCPL solutions" data-banner-slider>
-  <div class="banner-slide active" style="--banner:url('../images/banners/banner-1.png')"><div class="container banner-content"><div class="banner-copy"><span class="banner-kicker">Trusted Technology Partner</span><h1>Megha Compusoft Pvt. Ltd.</h1><div class="google-rating"><span class="google-word"><i>G</i><i>o</i><i>o</i><i>g</i><i>l</i><i>e</i></span><strong>4.2 ★</strong><span>Customer Rating</span></div><p>20+ years of experience delivering dependable business technology and support.</p><a class="btn banner-btn" href="about.html">Get Started <span>→</span></a></div></div></div>
+  <div class="banner-slide active" style="--banner:url('../images/banners/banner-1.png')"><div class="container banner-content"><div class="banner-copy"><span class="banner-kicker">Trusted Technology Partner</span><h1>Megha Compusoft Pvt. Ltd.</h1><div class="google-rating"><span class="google-word"><i>G</i><i>o</i><i>o</i><i>g</i><i>l</i><i>e</i></span><strong>4.5 ★</strong><span>Customer Rating</span></div><p>20+ years of experience delivering dependable business technology and support.</p><a class="btn banner-btn" href="about.html">Get Started <span>→</span></a></div></div></div>
+  <div class="banner-slide eazy-sfa-slide"><div class="eazy-sfa-visual" aria-hidden="true"><img src="assets/images/banners/eazy-sfa-banner.webp" alt=""></div><div class="container banner-content"><div class="banner-copy"><span class="banner-kicker">EAZY SFA · Sales Force Automation</span><h2>Smarter field sales.<br>Greater visibility.</h2><p>AI-powered sales force automation for manufacturers, FMCG brands and distributors.</p><p class="sfa-features">Smart route planning · Live order capture<br>Field attendance · Offline access</p><a class="btn banner-btn" href="eazy-sfa.html">Explore EAZY SFA <span>→</span></a></div></div></div>
   <div class="banner-slide" style="--banner:url('../images/banners/banner-2.png')"><div class="container banner-content"><div class="banner-copy"><span class="banner-kicker">AI Solutions</span><h2>Turn business challenges into intelligent action.</h2><p>Automate decisions, simplify workflows and unlock faster insights with practical AI built for your business.</p><a class="btn banner-btn" href="contact.html">Contact Us <span>→</span></a></div></div></div>
   <div class="banner-slide tally-slide" style="--banner:url('../images/banners/banner-3.png')"><div class="container banner-content"><div class="banner-copy"><span class="banner-kicker">TallyPrime Solutions</span><h2>Power your business with smarter accounting.</h2><p>From licensing and implementation to customization, cloud access and expert support.</p><a class="btn banner-btn" href="products.html#tally-prime-silver">Explore Software <span>→</span></a></div></div></div>
   <div class="banner-slide" style="--banner:url('../images/banners/banner-4.png')"><div class="container banner-content"><div class="banner-copy"><span class="banner-kicker">Hardware & Infrastructure</span><h2>Reliable technology. Built for business continuity.</h2><p>Desktops, laptops, servers, storage and networking designed, supplied and supported by one expert team.</p><a class="btn banner-btn" href="contact.html">Contact Us <span>→</span></a></div></div></div>
